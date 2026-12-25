@@ -948,7 +948,7 @@ const GestureTree: React.FC = () => {
         <div className="flex justify-between items-start w-full">
             <div className="bg-black/60 backdrop-blur-md p-4 rounded-xl border border-white/10 shadow-xl">
                 <h1 className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-yellow-200 via-yellow-400 to-yellow-600">
-                    Gesture Christmas Tree
+                    送给许天爱
                 </h1>
                 <div className="mt-2 text-sm text-gray-300 font-mono">
                     <div className="flex items-center gap-2">
@@ -1027,7 +1027,7 @@ const GestureTree: React.FC = () => {
         `}
         >
              <div className="text-6xl font-black text-yellow-100 drop-shadow-[0_0_30px_rgba(255,215,0,0.8)] tracking-tighter mix-blend-screen">
-                 MERRY CHRISTMAS
+                 圣诞快乐
              </div>
         </div>
 
