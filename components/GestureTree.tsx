@@ -793,7 +793,7 @@ const GestureTree: React.FC = () => {
                   const fwGeometry = new THREE.BufferGeometry();
                   const fwPositions = new Float32Array(FW_PARTICLES * 3);
                   const fwVelocities = new Float32Array(FW_PARTICLES * 3);
-                  const fwColors = new THREE.Float32Array(FW_PARTICLES * 3);
+                  const fwColors = new Float32Array(FW_PARTICLES * 3);
                   const fwSizes = new Float32Array(FW_PARTICLES);
 
                   // 每层不同颜色，更丰富
